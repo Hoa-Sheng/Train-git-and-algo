@@ -1,1 +1,2 @@
 tldr # a ne pas mettre pour un vrai boulot, il permet d'aider sur tout les commandes git 
+ipykernel
